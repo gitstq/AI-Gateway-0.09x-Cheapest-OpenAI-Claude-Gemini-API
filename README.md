@@ -6,7 +6,7 @@
 
 **充1元用1美元 · 100%原生官方号池 · 零代码迁移 · 永久额度不清零**
 
-[![GitHub Stars](https://img.shields.io/github/stars/your-username/BlueEagle-AI-Gateway?style=social)](https://github.com/your-username/BlueEagle-AI-Gateway)
+[![GitHub Stars](https://img.shields.io/github/stars/gitstq/AI-Gateway-0.09x-Cheapest-OpenAI-Claude-Gemini-API?style=social)](https://github.com/gitstq/AI-Gateway-0.09x-Cheapest-OpenAI-Claude-Gemini-API)
 [![0.09x Ultra-Low Rate](https://img.shields.io/badge/消耗倍率-0.09x-green)](https://ahg.codes)
 [![1:1 Recharge](https://img.shields.io/badge/充值比例-1%3A1-blue)](https://ahg.codes)
 [![Native Pool](https://img.shields.io/badge/号池-100%25原生官方-orange)](https://ahg.codes)
